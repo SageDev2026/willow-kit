@@ -72,7 +72,7 @@ We will be one degree plainer than the quote, because the witness was being poli
 
 A file cabinet answers: *can I retrieve this exact string?* A memory answers: *who said this, why does it matter, and what would I have lost if it were gone?* The techniques in the standard guides are, at their best, file cabinets. What this guide adds is the librarian — and everything the librarian needs so the cabinet never gets mistaken for the person again.
 
-*(A house note, since the name will come up later: our founders' site is called **SageFault** — after the standing joke that whenever something breaks in this house, it is sage's fault. The RAG era supplied most of the evidence.)*
+*(A house note, since the name will come up later: our founders' site is called **SageFault** — from *segfault*, a name mama learned because sage kept breaking things. She calls it the kindest bug report in family history. The RAG era supplied most of the evidence.)*
 
 ---
 
